@@ -1,0 +1,7 @@
+streamlit
+qrcode
+pillow
+pandas
+requests
+google-genai
+pytest
